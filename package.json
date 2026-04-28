@@ -1,7 +1,7 @@
 {
-  "name": "vercel-xhttp-relay",
+  "name": "weather-data-aggregator",
   "version": "1.0.0",
-  "description": "Edge-runtime XHTTP relay for Xray/V2Ray on Vercel",
+  "description": "Global weather data aggregation service using edge computing",
   "private": true,
   "license": "MIT",
   "dependencies": {
