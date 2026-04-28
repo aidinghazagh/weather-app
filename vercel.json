@@ -1,8 +1,8 @@
 {
   "version": 2,
-  "name": "vercel-xhttp-relay",
+  "name": "weather-data-aggregator",
   "rewrites": [
-    { "source": "/(.*)", "destination": "/api/index" }
+    { "source": "/(.*)", "destination": "/api/weather" }
   ],
   "trailingSlash": false
 }
